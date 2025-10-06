@@ -1,0 +1,157 @@
+/* Resetando margens e paddings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Cor de fundo para o corpo */
+body {
+    background-color: #1a1a1a; /* Cor de fundo escura */
+    color: #fff;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #141414; /* Cor de fundo mais escura para o header */
+    border-bottom: 3px solid #6a0dad; /* Roxo semelhante ao da logo */
+}
+
+header .logo {
+    display: flex;
+    align-items: center;
+    color: #00bcd4; /* Azul claro */
+    font-size: 24px;
+}
+
+header .logo img {
+    margin-right: 10px;
+    width: 50px;
+    height: 50px;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+}
+
+header nav ul li {
+    margin-right: 20px;
+}
+
+header nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+header nav ul li a:hover {
+    color: #6a0dad; /* Mudança de cor para o roxo da logo */
+}
+
+/* Estilo para o botão de login */
+header .login a {
+    color: #00bcd4; /* Azul claro */
+    text-decoration: none;
+    font-weight: bold;
+}
+
+header .login a:hover {
+    color: #6a0dad; /* Quando passar o mouse, roxo */
+}
+
+/* Estilização do Banner */
+.banner {
+    text-align: center;
+    background-color: #1c1c1c;
+    padding: 60px 20px;
+    margin-top: 40px;
+}
+
+.banner h2 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #00bcd4; /* Azul claro */
+    margin-bottom: 10px;
+}
+
+.banner p {
+    font-size: 18px;
+    color: #bbb; /* Cor mais suave para o texto */
+}
+
+/* Estilo dos produtos */
+.produtos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin: 20px;
+}
+
+.card {
+    width: 250px;
+    padding: 20px;
+    background-color: #2a2a2a;
+    border-radius: 8px;
+    text-align: center;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 15px rgba(0, 188, 212, 0.3); /* Azul claro */
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    font-size: 20px;
+    color: #00bcd4; /* Azul claro */
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 16px;
+    color: #bbb;
+    margin-bottom: 15px;
+}
+
+.card button {
+    background-color: #6a0dad; /* Roxo */
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+    font-weight: bold;
+}
+
+.card button:hover {
+    background-color: #9b4dca; /* Roxo mais claro */
+}
+footer {
+    background-color: #222;
+    color: #f9f9f9;
+    text-align: center;
+    padding: 20px 10px;
+    margin-top: 40px;
+    border-top: 2px solid #555;
+}
+
+footer .rodape-conteudo {
+    max-width: 900px;
+    margin: 0 auto;
+    
